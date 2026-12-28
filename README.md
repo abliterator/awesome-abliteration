@@ -125,6 +125,7 @@ Listed alphabetically. Inclusion is not an endorsement, and model lineups change
 - [Featherless](https://featherless.ai/models?training=abliterated) - Serverless hosting of Hugging Face models, with 1,401 models tagged abliterated on 2026-11-27.
 - [Lyber](https://www.lyber.ai/) - OpenAI-compatible API for abliterated models, including Kimi K3.1 Pro and DeepSeek V4.1 Flash 1017, with Anthropic Messages support.
 - [Silk Compute](https://silkcompute.com/) - Pay-per-token API for abliterated Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3, with Chat Completions, Responses and Messages endpoints.
+- [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api) - Hosted API for abliterated chat models, compatible with OpenAI Chat Completions and Anthropic Messages.
 - [Venice](https://docs.venice.ai/models/text) - OpenAI-compatible API whose model list includes models labeled Abliterated, Heretic and Uncensored.
 
 ## Related techniques
