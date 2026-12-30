@@ -120,6 +120,7 @@ Benchmarks the papers above use:
 
 Listed alphabetically. Inclusion is not an endorsement, and model lineups change; check each provider's page.
 
+- [AbliteratedAI](https://abliteratedai.io/) - Hosted API for abliterated DeepSeek V4.1 Flash 1214, GLM 5.3, GLM 5.3 Flash, GLM 5.4, Kimi K3.1 Pro and Qwen4 35B models, with OpenAI-compatible Chat Completions and Anthropic Messages/Responses compatibility endpoints.
 - [abliteration.ai](https://abliteration.ai/) - Hosted API for abliterated models, compatible with OpenAI Chat Completions and Anthropic Messages.
 - [Abliterator](https://abliterator.ai/) - Hosted API for abliterated Kimi K3.1 Pro and DeepSeek V4.1 Flash, compatible with OpenAI Chat Completions and Anthropic Messages.
 - [Featherless](https://featherless.ai/models?training=abliterated) - Serverless hosting of Hugging Face models, with 1,401 models tagged abliterated on 2026-11-27.
